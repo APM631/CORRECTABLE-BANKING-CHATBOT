@@ -18,7 +18,7 @@ Unlike a conventional chatbot interface that may hide how a request was interpre
 
 ## Interactive Prototype
 
-[Launch the live prototype](YOUR-GITHUB-PAGES-URL)
+[Launch the live prototype](https://apm631.github.io/CORRECTABLE-BANKING-CHATBOT/)
 
 The prototype uses simulated banking services and account information. It is a demonstration of the interaction logic, not a live banking system.
 
